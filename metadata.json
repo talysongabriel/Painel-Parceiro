@@ -1,0 +1,6 @@
+{
+  "name": "Logo Ali Parceiro",
+  "description": "Aplicativo para empresas e comerciantes solicitarem entregadores para realizar entregas na rede Logo Ali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
